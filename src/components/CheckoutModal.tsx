@@ -59,7 +59,7 @@ export default function CheckoutModal({
   const [createdOrder, setCreatedOrder] = useState<any | null>(null);
 
   // Cost breakups
-  const shippingCost = subtotal >= 300 ? 0 : 15;
+  const shippingCost = subtotal >= 15000 ? 0 : 1000;
   const discountAmount = subtotal * (discountPercent / 100);
   const totalCost = subtotal + shippingCost - discountAmount;
 
@@ -262,7 +262,7 @@ export default function CheckoutModal({
       id: `BXB-${mockId}`,
       status: 'processing',
       total: totalCost.toFixed(2),
-      currency: 'USD',
+      currency: 'PKR',
       simulated: true,
     });
 
@@ -467,7 +467,7 @@ export default function CheckoutModal({
                         )}
                       </div>
                       <span className="font-semibold text-neutral-900 font-mono shrink-0">
-                        ${(item.product.price * item.quantity).toFixed(2)}
+                        PKR {(item.product.price * item.quantity).toFixed(2)}
                       </span>
                     </div>
                   ))}
@@ -477,21 +477,21 @@ export default function CheckoutModal({
                 <div className="border-t border-neutral-200 pt-4 space-y-2.5 text-xs">
                   <div className="flex justify-between text-neutral-600">
                     <span>Subtotal</span>
-                    <span className="font-mono">${subtotal.toFixed(2)}</span>
+                    <span className="font-mono">PKR {subtotal.toFixed(2)}</span>
                   </div>
                   <div className="flex justify-between text-neutral-600">
                     <span>Shipping</span>
-                    <span>{shippingCost === 0 ? 'FREE' : `$${shippingCost.toFixed(2)}`}</span>
+                    <span>{shippingCost === 0 ? 'FREE' : `PKR ${shippingCost.toFixed(2)}`}</span>
                   </div>
                   {discountPercent > 0 && (
                     <div className="flex justify-between text-emerald-700 font-semibold bg-emerald-50 p-1.5 rounded-sm">
                       <span>Promo Discount ({discountPercent}%)</span>
-                      <span className="font-mono">-${discountAmount.toFixed(2)}</span>
+                      <span className="font-mono">-PKR {discountAmount.toFixed(2)}</span>
                     </div>
                   )}
                   <div className="flex justify-between text-sm font-bold text-neutral-950 border-t border-neutral-200 pt-3">
                     <span>Order Total</span>
-                    <span className="font-mono text-base">${totalCost.toFixed(2)}</span>
+                    <span className="font-mono text-base">PKR {totalCost.toFixed(2)}</span>
                   </div>
                 </div>
               </div>
@@ -666,7 +666,7 @@ export default function CheckoutModal({
                 <div className="flex justify-between">
                   <span className="text-neutral-500 uppercase font-bold text-[9px]">Total Synced Charge</span>
                   <span className="font-bold text-neutral-950 font-mono">
-                    ${Number(createdOrder.total).toFixed(2)} {createdOrder.currency}
+                    PKR {Number(createdOrder.total).toFixed(2)}
                   </span>
                 </div>
 
@@ -741,7 +741,7 @@ export default function CheckoutModal({
                   </>
                 ) : (
                   <>
-                    <span>Confirm & Pay ${totalCost.toFixed(2)}</span>
+                    <span>Confirm & Pay PKR {totalCost.toFixed(2)}</span>
                   </>
                 )}
               </button>

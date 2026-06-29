@@ -31,11 +31,25 @@ export default function ProductGrid({
   const [showFilters, setShowFilters] = useState<boolean>(true);
   const [gridCols, setGridCols] = useState<3 | 4>(4);
 
-  // Dynamic Categories extracted from product feeds
+  // Dynamic Categories extracted from product feeds with custom prioritized ordering
   const categories = useMemo(() => {
     const list = new Set<string>();
     products.forEach(p => p.categories.forEach(c => list.add(c)));
-    return ["All", ...Array.from(list)];
+    
+    // Custom sort order to prioritize Dry-Fit Apparel first, then Shoes
+    const sortedList = Array.from(list).sort((a, b) => {
+      const priority: Record<string, number> = {
+        'Dry-Fit Apparel': 1,
+        'Shoes': 2,
+        'New Drops': 3
+      };
+      const aPri = priority[a] || 99;
+      const bPri = priority[b] || 99;
+      if (aPri !== bPri) return aPri - bPri;
+      return a.localeCompare(b);
+    });
+
+    return ["All", ...sortedList];
   }, [products]);
 
   // Determine Max Price from actual list
@@ -212,8 +226,8 @@ export default function ProductGrid({
                     className="w-full cursor-pointer h-1.5 bg-neutral-200 rounded-none appearance-none accent-neutral-900"
                   />
                   <div className="flex items-center justify-between mt-2.5 text-xs text-neutral-500 font-mono">
-                    <span>Min: $10.00</span>
-                    <span className="font-extrabold text-neutral-900">Max: ${maxPrice.toFixed(2)}</span>
+                    <span>Min: PKR 1,000</span>
+                    <span className="font-extrabold text-neutral-900">Max: PKR {maxPrice.toFixed(2)}</span>
                   </div>
                 </div>
 

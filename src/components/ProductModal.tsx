@@ -137,11 +137,11 @@ export default function ProductModal({
             <div className="mt-3 flex items-baseline space-x-3 text-lg">
               {product.on_sale && product.regular_price ? (
                 <>
-                  <span className="font-bold text-neutral-950">${product.price.toFixed(2)}</span>
-                  <span className="text-sm text-neutral-400 line-through">${product.regular_price.toFixed(2)}</span>
+                  <span className="font-bold text-neutral-950">PKR {product.price.toFixed(2)}</span>
+                  <span className="text-sm text-neutral-400 line-through">PKR {product.regular_price.toFixed(2)}</span>
                 </>
               ) : (
-                <span className="font-bold text-neutral-950">${product.price.toFixed(2)}</span>
+                <span className="font-bold text-neutral-950">PKR {product.price.toFixed(2)}</span>
               )}
             </div>
 

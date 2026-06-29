@@ -34,11 +34,11 @@ export default function Header({
 }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
-  // Replacement navigation links: "Shop All", "Shoes", "Dry-Fit Apparel", "New Drops"
+  // Replacement navigation links: "Shop All", "Dry-Fit Apparel", "Shoes", "New Drops"
   const navItems = [
     { id: 'All', label: 'Shop All' },
-    { id: 'Shoes', label: 'Shoes' },
     { id: 'Dry-Fit Apparel', label: 'Dry-Fit Apparel' },
+    { id: 'Shoes', label: 'Shoes' },
     { id: 'New Drops', label: 'New Drops' },
   ];
 

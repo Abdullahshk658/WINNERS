@@ -657,7 +657,7 @@ export default function App() {
                         <h3 className="text-xs font-bold text-neutral-900 tracking-wide uppercase truncate">
                           {p.name}
                         </h3>
-                        <p className="text-xs font-semibold text-neutral-900 mt-1">${p.price.toFixed(2)}</p>
+                        <p className="text-xs font-semibold text-neutral-900 mt-1">PKR {p.price.toFixed(2)}</p>
                       </div>
 
                       <div className="flex items-center space-x-2 shrink-0">

@@ -22,7 +22,7 @@ export default function CartDrawer({
   if (!isOpen) return null;
 
   const subtotal = cartItems.reduce((acc, item) => acc + item.product.price * item.quantity, 0);
-  const freeShippingThreshold = 250;
+  const freeShippingThreshold = 15000;
   const progressPercent = Math.min((subtotal / freeShippingThreshold) * 100, 100);
   const remainingForFreeShipping = freeShippingThreshold - subtotal;
 
@@ -62,7 +62,7 @@ export default function CartDrawer({
           <div className="px-6 py-4 bg-neutral-50/80 border-b border-neutral-100 text-left">
             {remainingForFreeShipping > 0 ? (
               <p className="text-[11px] text-neutral-600 font-semibold uppercase tracking-wide">
-                Add <span className="font-extrabold text-black">${remainingForFreeShipping.toFixed(2)}</span> more to unlock{' '}
+                Add <span className="font-extrabold text-black">PKR {remainingForFreeShipping.toFixed(2)}</span> more to unlock{' '}
                 <span className="font-black text-neutral-950 underline decoration-[#ccff00] decoration-2">Free Express Shipping</span>!
               </p>
             ) : (
@@ -118,7 +118,7 @@ export default function CartDrawer({
 
                   {/* Price */}
                   <p className="text-xs font-bold text-neutral-900 mt-2">
-                    ${item.product.price.toFixed(2)}
+                    PKR {item.product.price.toFixed(2)}
                   </p>
 
                   {/* Controls */}
@@ -178,7 +178,7 @@ export default function CartDrawer({
           <div className="p-6 border-t border-neutral-150 bg-neutral-50/80 space-y-4">
             <div className="flex items-center justify-between text-left">
               <span className="text-xs font-bold text-neutral-400 uppercase tracking-widest">Subtotal</span>
-              <span className="text-base font-black text-neutral-900 font-mono">${subtotal.toFixed(2)}</span>
+              <span className="text-base font-black text-neutral-900 font-mono">PKR {subtotal.toFixed(2)}</span>
             </div>
             <p className="text-[10px] text-neutral-400 leading-normal text-left uppercase tracking-wide">
               Shipping, taxes, and potential discounts are calculated dynamically on checkout.

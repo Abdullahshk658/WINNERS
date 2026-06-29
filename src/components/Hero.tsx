@@ -15,21 +15,21 @@ interface Slide {
 const slides: Slide[] = [
   {
     id: 1,
-    title: "ENGINEERED FOR MOTION / NEXT-GEN SNEAKERS",
-    subtitle: "Experience maximum muscle support, adaptive ventilation, and explosive carbon-fiber spring returns.",
-    tagline: "ELITE PERFORMANCE",
-    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=1920",
-    category: "Shoes",
-    model: "Model: Isabella R. / Gear: WINNERS Fly V2"
-  },
-  {
-    id: 2,
     title: "ZERO CHAFE VAPORKNIT APPAREL",
     subtitle: "Engineered with laser-cut ventilation zones and dynamic thermoregulating fabrics that cool on contact.",
     tagline: "NEXT-GEN DRY-FIT",
     image: "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&q=80&w=1920",
     category: "Dry-Fit Apparel",
     model: "Model: Marcus V. / Gear: Stealth Compression Vest"
+  },
+  {
+    id: 2,
+    title: "ENGINEERED FOR MOTION / NEXT-GEN SNEAKERS",
+    subtitle: "Experience maximum muscle support, adaptive ventilation, and explosive carbon-fiber spring returns.",
+    tagline: "ELITE PERFORMANCE",
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&q=80&w=1920",
+    category: "Shoes",
+    model: "Model: Isabella R. / Gear: WINNERS Fly V2"
   },
   {
     id: 3,

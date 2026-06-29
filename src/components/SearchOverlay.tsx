@@ -131,7 +131,7 @@ export default function SearchOverlay({ isOpen, onClose, products, onProductClic
                       {p.name}
                     </h3>
                     <p className="text-xs font-mono font-bold text-neutral-900 mt-1">
-                      ${p.price.toFixed(2)}
+                      PKR {p.price.toFixed(2)}
                     </p>
                   </div>
                   <div className="opacity-0 group-hover:opacity-100 transition-all p-1.5 bg-black text-white rounded-full">

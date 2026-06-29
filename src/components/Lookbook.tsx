@@ -132,7 +132,7 @@ export default function Lookbook({ products, onProductClick, onAddToCart }: Look
                               {matchedProduct.name}
                             </h4>
                             <p className="text-[11px] font-bold text-neutral-900 mt-0.5">
-                              ${matchedProduct.price.toFixed(2)}
+                              PKR {matchedProduct.price.toFixed(2)}
                             </p>
                           </div>
                         </div>
@@ -196,7 +196,7 @@ export default function Lookbook({ products, onProductClick, onAddToCart }: Look
                           {product.categories.join(', ')}
                         </p>
                         <p className="text-xs font-extrabold text-neutral-900 mt-1">
-                          ${product.price.toFixed(2)}
+                          PKR {product.price.toFixed(2)}
                         </p>
                       </div>
                       <div className="opacity-0 group-hover:opacity-100 transition-opacity p-1.5 bg-[#ccff00] text-black rounded-none">

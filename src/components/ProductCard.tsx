@@ -149,11 +149,11 @@ export default function ProductCard({
         <div className="mt-2 flex items-baseline space-x-2 text-xs">
           {product.on_sale && product.regular_price ? (
             <>
-              <span className="font-extrabold text-neutral-900">${product.price.toFixed(2)}</span>
-              <span className="text-neutral-400 line-through font-normal">${product.regular_price.toFixed(2)}</span>
+              <span className="font-extrabold text-neutral-900">PKR {product.price.toFixed(2)}</span>
+              <span className="text-neutral-400 line-through font-normal">PKR {product.regular_price.toFixed(2)}</span>
             </>
           ) : (
-            <span className="font-extrabold text-neutral-900">${product.price.toFixed(2)}</span>
+            <span className="font-extrabold text-neutral-900">PKR {product.price.toFixed(2)}</span>
           )}
         </div>
       </div>
