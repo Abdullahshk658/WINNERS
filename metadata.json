@@ -1,0 +1,6 @@
+{
+  "name": "WINNERS Elite Athletic Store",
+  "description": "The official WINNERS (SINCE BORN) premium athletic e-commerce storefront for sneakers and performance apparel, featuring high-contrast accents, custom lookbooks, dynamic sliders, and live WooCommerce integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
