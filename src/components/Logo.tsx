@@ -1,4 +1,6 @@
 import React from 'react';
+// @ts-ignore
+import logoSvg from '../assets/images/logo.svg';
 
 interface LogoProps {
   className?: string;
@@ -77,46 +79,16 @@ export default function Logo({
     );
   }
 
-  // Otherwise, render our high-fidelity, hand-crafted vector representation matching the user's attachment!
-  // The attachment features an abstract elegant golden/bronze bordered athletic figure with a rich crimson body,
-  // striking an active, victorious, jumping posture.
   return (
     <div className={`flex items-center gap-2.5 ${className}`}>
       {/* High-fidelity Vector Athletics Figure */}
-      <svg 
-        viewBox="0 0 120 120" 
-        className={`${iconSizes[size]} drop-shadow-sm select-none`}
-        fill="none" 
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        {/* Figure Head (Crimson/Burgundy filled with Golden border) */}
-        <circle 
-          cx="55" 
-          cy="32" 
-          r="9" 
-          fill="#701519" 
-          stroke="#C5A059" 
-          strokeWidth="2" 
-        />
-        
-        {/* Dynamic Upper Body & Arm outstretched (Victoriously pointing up/right) */}
-        <path 
-          d="M 22 14 C 22 14, 38 42, 54 44 C 63 45, 66 31, 66 31 C 66 31, 58 53, 50 56 C 36 61, 22 14, 22 14 Z" 
-          fill="#701519" 
-          stroke="#C5A059" 
-          strokeWidth="2.2"
-          strokeLinejoin="round" 
-        />
-
-        {/* Dynamic Lower Body & Leg in powerful stance (Active sweep left and down) */}
-        <path 
-          d="M 43 61 C 47 57, 56 61, 62 67 C 69 74, 98 103, 98 103 C 98 103, 76 96, 56 86 C 45 81, 41 81, 37 83 C 32 85, 36 71, 43 61 Z" 
-          fill="#701519" 
-          stroke="#C5A059" 
-          strokeWidth="2.2"
-          strokeLinejoin="round" 
-        />
-      </svg>
+      <img 
+        src={logoSvg} 
+        alt="WINNERS Logo" 
+        className={`${iconSizes[size]} select-none object-contain`}
+        style={{ filter: 'drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.15))' }}
+        referrerPolicy="no-referrer"
+      />
 
       {!iconOnly && (
         <div className="flex flex-col text-left">
